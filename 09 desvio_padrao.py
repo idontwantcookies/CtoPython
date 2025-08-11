@@ -4,6 +4,7 @@ from math import sqrt
 # Quando criamos uma lista em Python, em geral, não inicializamos seus valores
 # imediatamente. Ao invés disso, a criamos vazia, e depois vamos acrescentando
 # valores a ela. Note que isso é impossível em C: vetores têm tamanho fixo.
+# Listas em C são estudadas em Estruturas de Dados (3o período).
 
 valores = []
 
